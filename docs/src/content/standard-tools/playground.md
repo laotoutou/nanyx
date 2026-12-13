@@ -83,9 +83,13 @@ tests that run them do: `import nanyx/text`, the module's old name, which the re
 
 # Sharing
 
-**Share** copies a link to the program, every file of it. The code is in the link itself, compressed, after the `#`, so
-it is stored nowhere else and never sent to the site. Opening a link shows the code but doesn't run it until you press Run, so
-a link can't start a program you haven't seen.
+**Share** copies a snapshot of the program, including every file. The link holds the compressed source after the `#`.
+The browser keeps that fragment out of the request it sends to the site. Opening the link shows the source. Press
+**Run** when you are ready to run it.
+
+When you open an editable shared program in a new page, it becomes the saved draft for that browser profile.
+Reloading the playground in that profile opens that draft. Save a link to your own work before opening another
+program, or use a separate profile to keep the two drafts apart. Read-only examples leave the saved draft alone.
 
 # Browsers
 
